@@ -1,0 +1,4 @@
+interface:
+  display_name: "Project Review"
+  short_description: "Review codebase bang tieng Viet voi evidence ro rang"
+  default_prompt: "Use $project-review to review the codebase. Focus on bugs, regression risk, missing tests, maintainability risk, and evidence-backed findings only."
