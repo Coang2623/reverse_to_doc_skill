@@ -15,7 +15,7 @@ Thay `YOUR_GITHUB_REPO` bằng dạng `owner/repo`.
 ```powershell
 python "C:\Users\nguye\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py" `
   --repo YOUR_GITHUB_REPO `
-  --path skills/project-review skills/project-documentation skills/project-manual-test-design
+  --path skillpack/skills/project-review skillpack/skills/project-documentation skillpack/skills/project-manual-test-design
 ```
 
 Ví dụ:
@@ -23,7 +23,7 @@ Ví dụ:
 ```powershell
 python "C:\Users\nguye\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py" `
   --repo myname/smart-pole `
-  --path skills/project-review skills/project-documentation skills/project-manual-test-design
+  --path skillpack/skills/project-review skillpack/skills/project-documentation skillpack/skills/project-manual-test-design
 ```
 
 ## 3. Cài từng skill riêng lẻ
@@ -33,7 +33,7 @@ python "C:\Users\nguye\.codex\skills\.system\skill-installer\scripts\install-ski
 ```powershell
 python "C:\Users\nguye\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py" `
   --repo YOUR_GITHUB_REPO `
-  --path skills/project-review
+  --path skillpack/skills/project-review
 ```
 
 ### project-documentation
@@ -41,7 +41,7 @@ python "C:\Users\nguye\.codex\skills\.system\skill-installer\scripts\install-ski
 ```powershell
 python "C:\Users\nguye\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py" `
   --repo YOUR_GITHUB_REPO `
-  --path skills/project-documentation
+  --path skillpack/skills/project-documentation
 ```
 
 ### project-manual-test-design
@@ -49,7 +49,7 @@ python "C:\Users\nguye\.codex\skills\.system\skill-installer\scripts\install-ski
 ```powershell
 python "C:\Users\nguye\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py" `
   --repo YOUR_GITHUB_REPO `
-  --path skills/project-manual-test-design
+  --path skillpack/skills/project-manual-test-design
 ```
 
 ## 4. Gỡ và cài lại

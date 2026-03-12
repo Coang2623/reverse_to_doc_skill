@@ -6,11 +6,11 @@ Repository nên có:
 
 - `README.md`
 - `AGENTS.md`
-- `shared/`
-- `examples/`
-- `skills/project-review/`
-- `skills/project-documentation/`
-- `skills/project-manual-test-design/`
+- `skillpack/shared/`
+- `skillpack/examples/`
+- `skillpack/skills/project-review/`
+- `skillpack/skills/project-documentation/`
+- `skillpack/skills/project-manual-test-design/`
 
 ## 2. Khởi tạo git repo cục bộ
 
@@ -54,7 +54,7 @@ git push -u origin main
 ```powershell
 python "C:\Users\nguye\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py" `
   --repo <owner>/<repo> `
-  --path skills/project-review skills/project-documentation skills/project-manual-test-design
+  --path skillpack/skills/project-review skillpack/skills/project-documentation skillpack/skills/project-manual-test-design
 ```
 
 ## 7. Kiểm tra trong Codex
