@@ -8,3 +8,9 @@ Các thành phần chính:
 - `skillpack/shared/`: nguyên tắc dùng chung
 - `skillpack/examples/`: mẫu đầu ra chuẩn
 - `skillpack/docs/`: hướng dẫn publish và cài đặt
+
+Tên các skill:
+
+- `sp-code-review`
+- `sp-documentation`
+- `sp-manual-test-design`

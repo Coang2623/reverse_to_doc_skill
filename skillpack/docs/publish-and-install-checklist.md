@@ -8,9 +8,9 @@ Repository nên có:
 - `AGENTS.md`
 - `skillpack/shared/`
 - `skillpack/examples/`
-- `skillpack/skills/project-review/`
-- `skillpack/skills/project-documentation/`
-- `skillpack/skills/project-manual-test-design/`
+- `skillpack/skills/sp-code-review/`
+- `skillpack/skills/sp-documentation/`
+- `skillpack/skills/sp-manual-test-design/`
 
 ## 2. Khởi tạo git repo cục bộ
 
@@ -54,7 +54,7 @@ git push -u origin main
 ```powershell
 python "C:\Users\nguye\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py" `
   --repo <owner>/<repo> `
-  --path skillpack/skills/project-review skillpack/skills/project-documentation skillpack/skills/project-manual-test-design
+  --path skillpack/skills/sp-code-review skillpack/skills/sp-documentation skillpack/skills/sp-manual-test-design
 ```
 
 ## 7. Kiểm tra trong Codex
@@ -64,6 +64,6 @@ Sau khi cài:
 - khởi động lại Codex
 - xác nhận skill xuất hiện trong `~/.codex/skills`
 - thử invoke:
-  - `$project-review`
-  - `$project-documentation`
-  - `$project-manual-test-design`
+  - `$sp-code-review`
+  - `$sp-documentation`
+  - `$sp-manual-test-design`

@@ -15,7 +15,7 @@ Thay `YOUR_GITHUB_REPO` bằng dạng `owner/repo`.
 ```powershell
 python "C:\Users\nguye\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py" `
   --repo YOUR_GITHUB_REPO `
-  --path skillpack/skills/project-review skillpack/skills/project-documentation skillpack/skills/project-manual-test-design
+  --path skillpack/skills/sp-code-review skillpack/skills/sp-documentation skillpack/skills/sp-manual-test-design
 ```
 
 Ví dụ:
@@ -23,33 +23,33 @@ Ví dụ:
 ```powershell
 python "C:\Users\nguye\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py" `
   --repo myname/smart-pole `
-  --path skillpack/skills/project-review skillpack/skills/project-documentation skillpack/skills/project-manual-test-design
+  --path skillpack/skills/sp-code-review skillpack/skills/sp-documentation skillpack/skills/sp-manual-test-design
 ```
 
 ## 3. Cài từng skill riêng lẻ
 
-### project-review
+### sp-code-review
 
 ```powershell
 python "C:\Users\nguye\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py" `
   --repo YOUR_GITHUB_REPO `
-  --path skillpack/skills/project-review
+  --path skillpack/skills/sp-code-review
 ```
 
-### project-documentation
+### sp-documentation
 
 ```powershell
 python "C:\Users\nguye\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py" `
   --repo YOUR_GITHUB_REPO `
-  --path skillpack/skills/project-documentation
+  --path skillpack/skills/sp-documentation
 ```
 
-### project-manual-test-design
+### sp-manual-test-design
 
 ```powershell
 python "C:\Users\nguye\.codex\skills\.system\skill-installer\scripts\install-skill-from-github.py" `
   --repo YOUR_GITHUB_REPO `
-  --path skillpack/skills/project-manual-test-design
+  --path skillpack/skills/sp-manual-test-design
 ```
 
 ## 4. Gỡ và cài lại
@@ -57,9 +57,9 @@ python "C:\Users\nguye\.codex\skills\.system\skill-installer\scripts\install-ski
 `skill-installer` sẽ dừng nếu thư mục skill đã tồn tại. Muốn cài lại:
 
 ```powershell
-Remove-Item -Recurse -Force "$env:USERPROFILE\.codex\skills\project-review"
-Remove-Item -Recurse -Force "$env:USERPROFILE\.codex\skills\project-documentation"
-Remove-Item -Recurse -Force "$env:USERPROFILE\.codex\skills\project-manual-test-design"
+Remove-Item -Recurse -Force "$env:USERPROFILE\.codex\skills\sp-code-review"
+Remove-Item -Recurse -Force "$env:USERPROFILE\.codex\skills\sp-documentation"
+Remove-Item -Recurse -Force "$env:USERPROFILE\.codex\skills\sp-manual-test-design"
 ```
 
 Sau đó chạy lại lệnh cài.
@@ -68,8 +68,8 @@ Sau đó chạy lại lệnh cài.
 
 Xác nhận các thư mục sau đã xuất hiện:
 
-- `~/.codex/skills/project-review`
-- `~/.codex/skills/project-documentation`
-- `~/.codex/skills/project-manual-test-design`
+- `~/.codex/skills/sp-code-review`
+- `~/.codex/skills/sp-documentation`
+- `~/.codex/skills/sp-manual-test-design`
 
 Sau khi cài xong, khởi động lại Codex để skill mới được nhận diện ổn định.

@@ -1,9 +1,9 @@
 ---
-name: project-review
+name: sp-code-review
 description: Dùng khi cần review codebase theo hướng bug, regression risk, thiếu test, rủi ro bảo trì và các điểm chưa đủ bằng chứng từ code.
 ---
 
-# Project Review Skill
+# SP Code Review Skill
 
 Skill này dùng để review một codebase hiện có theo hướng thực dụng.
 

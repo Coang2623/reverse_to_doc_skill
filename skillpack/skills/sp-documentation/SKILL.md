@@ -1,9 +1,9 @@
 ---
-name: project-documentation
+name: sp-documentation
 description: Dùng khi cần reverse-engineer codebase thành bộ tài liệu kỹ thuật chi tiết bằng tiếng Việt, chỉ dựa trên bằng chứng từ code và artifact trong repo.
 ---
 
-# Project Documentation Skill
+# SP Documentation Skill
 
 Skill này dùng để biến một codebase thành bộ tài liệu kỹ thuật chi tiết.
 

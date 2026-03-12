@@ -1,0 +1,4 @@
+interface:
+  display_name: "SP Manual Test Design"
+  short_description: "Sinh manual test cases bang tieng Viet tu code va tai lieu co evidence"
+  default_prompt: "Use $sp-manual-test-design to produce evidence-backed manual test cases in Vietnamese with clear traceability."

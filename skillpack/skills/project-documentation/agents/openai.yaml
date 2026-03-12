@@ -1,4 +1,0 @@
-interface:
-  display_name: "Project Documentation"
-  short_description: "Reverse-engineer codebase thanh tai lieu ky thuat chi tiet bang tieng Viet"
-  default_prompt: "Use $project-documentation to generate evidence-backed technical documentation in Vietnamese from the codebase only."

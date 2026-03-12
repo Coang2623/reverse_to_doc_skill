@@ -1,9 +1,9 @@
 ---
-name: project-manual-test-design
+name: sp-manual-test-design
 description: Dùng khi cần sinh manual test cases có độ phủ lớn từ codebase và bộ tài liệu đã được reverse-engineer, với truy vết rõ ràng về evidence.
 ---
 
-# Project Manual Test Design Skill
+# SP Manual Test Design Skill
 
 Skill này dùng để sinh manual test cases từ codebase và tài liệu kỹ thuật đã có.
 

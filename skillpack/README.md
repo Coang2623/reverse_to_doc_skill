@@ -2,9 +2,9 @@
 
 Bộ repository này chứa 3 skill chuyên biệt cho Codex:
 
-- `project-review`
-- `project-documentation`
-- `project-manual-test-design`
+- `sp-code-review`
+- `sp-documentation`
+- `sp-manual-test-design`
 
 Mục tiêu của bộ skill:
 
@@ -25,9 +25,9 @@ Nguyên tắc cốt lõi:
 ```text
 skillpack/
   skills/
-    project-review/
-    project-documentation/
-    project-manual-test-design/
+    sp-code-review/
+    sp-documentation/
+    sp-manual-test-design/
   shared/
     common-principles.md
     evidence-and-traceability.md
@@ -46,7 +46,7 @@ skillpack/
 
 ## Skill hiện có
 
-### 1. project-review
+### 1. sp-code-review
 
 Sinh báo cáo review tập trung vào:
 
@@ -60,7 +60,7 @@ Sinh báo cáo review tập trung vào:
 
 - `review-report.md`
 
-### 2. project-documentation
+### 2. sp-documentation
 
 Reverse-engineer codebase thành bộ tài liệu:
 
@@ -71,7 +71,7 @@ Reverse-engineer codebase thành bộ tài liệu:
 - `sequence-flow.md`
 - `screen-spec.md` nếu repo có UI
 
-### 3. project-manual-test-design
+### 3. sp-manual-test-design
 
 Sinh manual test cases theo định dạng truyền thống:
 
@@ -89,5 +89,5 @@ Sinh manual test cases theo định dạng truyền thống:
 ## Ghi chú
 
 - `screen-spec.md` phải bỏ qua nếu repo chỉ có backend.
-- `review-report.md` thuộc riêng skill `project-review`, không gộp vào `project-documentation`.
+- `review-report.md` thuộc riêng skill `sp-code-review`, không gộp vào `sp-documentation`.
 - Các skill dùng chung nguyên tắc trong thư mục `skillpack/shared/` và bộ output mẫu trong thư mục `skillpack/examples/`.

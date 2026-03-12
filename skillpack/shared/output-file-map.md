@@ -1,12 +1,12 @@
 # Sơ Đồ File Đầu Ra
 
-## 1. Skill project-review
+## 1. Skill sp-code-review
 
 Đầu ra mặc định:
 
 - `review-report.md`
 
-## 2. Skill project-documentation
+## 2. Skill sp-documentation
 
 Đầu ra mặc định:
 
@@ -17,7 +17,7 @@
 - `sequence-flow.md`
 - `screen-spec.md` nếu repo có UI
 
-## 3. Skill project-manual-test-design
+## 3. Skill sp-manual-test-design
 
 Đầu ra mặc định:
 
